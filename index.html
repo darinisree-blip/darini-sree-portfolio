@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of Darini Sree — Talent Acquisition, Technical Recruitment, HR Operations, writing and workplace psychology.">
+<title>Darini Sree | Talent Acquisition &amp; HR Portfolio</title>
+<style>
+:root{--navy:#14283f;--blue:#234e70;--teal:#3d8b88;--ink:#243447;--muted:#667789;--paper:#f5f7f9;--white:#fff;--line:#e2e8ee;--gold:#c99b54}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1120px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em;color:var(--navy)}.brand span{color:var(--teal)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:.88rem;color:#536477;font-weight:600}
+.hero{background:linear-gradient(120deg,#14283f 0%,#234e70 65%,#2f7778 100%);color:white;padding:92px 0 84px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-100px;top:-180px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 90px rgba(255,255,255,.025)}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:700;color:#b8d8d7}
+h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.04;letter-spacing:-.045em;margin:18px 0 16px;max-width:800px}
+.hero p{font-size:1.15rem;color:#e1ebf1;max-width:720px;margin:0 0 28px}.hero .sub{font-size:.98rem;color:#c5d5e1;max-width:700px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 19px;border-radius:7px;font-weight:700;font-size:.92rem}.btn.primary{background:white;color:var(--navy)}.btn.outline{border:1px solid rgba(255,255,255,.55);color:white}
+section{padding:76px 0}.section-head{max-width:720px;margin-bottom:30px}.kicker{color:var(--teal);font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800}h2{font-size:clamp(1.9rem,4vw,2.65rem);line-height:1.15;color:var(--navy);margin:8px 0 12px;letter-spacing:-.03em}.lead{font-size:1.06rem;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:25px;box-shadow:0 7px 24px rgba(20,40,63,.035)}.card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted)}.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{font-size:.76rem;background:#edf4f4;color:#356f70;padding:5px 9px;border-radius:20px;font-weight:650}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}.about-copy p{color:var(--muted)}.highlight{background:#eaf1f4;border-left:4px solid var(--teal);padding:20px 22px;border-radius:0 10px 10px 0;color:#385064}
+.timeline{border-left:2px solid #d7e2e8;margin-left:8px;padding-left:25px;display:grid;gap:24px}.item{position:relative}.item:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--teal);left:-32px;top:8px;border:3px solid var(--paper)}.item h3{margin:0;color:var(--navy)}.meta{font-size:.86rem;color:var(--teal);font-weight:700;margin:3px 0 8px}.item p,.item li{color:var(--muted)}.item ul{margin:8px 0;padding-left:20px}
+.band{background:#eaf0f4}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.project{background:white;border-radius:13px;padding:25px;border:1px solid var(--line)}.project .num{font-size:.78rem;color:var(--teal);font-weight:800;letter-spacing:.12em}.project h3{color:var(--navy);margin:8px 0}.project p{color:var(--muted);margin:0}
+.article{border-top:3px solid var(--teal)}.article small{color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.article h3{font-size:1.15rem;margin:10px 0}.article p{margin-bottom:14px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:white;border:1px solid var(--line);border-radius:7px;padding:9px 13px;color:#42576a;font-weight:600;font-size:.9rem}
+.contact{background:var(--navy);color:white}.contact h2{color:white}.contact .lead{color:#c9d6e0}.contact a{color:#b8d8d7}.contact-card{border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:25px;margin-top:26px}
+footer{background:#0e1d2d;color:#aebdca;padding:22px 0;font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.nav{align-items:flex-start;padding:15px 0;flex-direction:column}nav{gap:12px}.hero{padding:70px 0}.grid,.about,.project-grid{grid-template-columns:1fr}section{padding:58px 0}.card,.project{padding:21px}}
+@media print{.topbar,.actions{display:none}.hero{padding:45px 0}section{padding:35px 0}body{background:white}.card,.project{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#home">DARINI SREE<span>.</span></a>
+<nav aria-label="Main navigation">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#writing">Writing</a><a href="#learning">Learning</a><a href="#contact">Contact</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Professional portfolio</div>
+<h1>People. Talent.<br>Ideas that move work forward.</h1>
+<p>I'm Darini Sree — a talent acquisition professional with an interest in HR, workplace psychology, human behaviour and the ideas that shape better working experiences.</p>
+<div class="sub">Talent Acquisition | Technical Recruitment | HR Operations<br>Writing · Workplace Psychology · Productivity · Human Behaviour</div>
+<div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn outline" href="https://www.linkedin.com/in/darinisree/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div class="about-copy"><div class="kicker">01 / About</div><h2>Connecting people, work and thoughtful ideas.</h2>
+<p>My professional experience spans technical talent acquisition, recruitment coordination and people-focused learning initiatives. In my current role at Biz Staffing Comrade, I work across specialised technology hiring and collaborate with stakeholders through the recruitment process.</p>
+<p>Alongside my professional work, I explore how people think, communicate and experience the workplace. Writing gives me a way to turn observations into questions, frameworks and conversations that others can engage with.</p>
+<p>I hold an MBA in Human Resources and Marketing from Hindusthan College of Engineering and Technology. My academic and practical interests continue to bring together people practices, communication, learning and workplace behaviour.</p></div>
+<aside><div class="highlight"><strong>My areas of focus</strong><br>Talent acquisition · HR and employee experience · Learning &amp; development · Workplace psychology · Writing and research</div>
+<div class="card" style="margin-top:18px"><h3>Education</h3><p><strong>MBA — Human Resources &amp; Marketing</strong><br>Hindusthan College of Engineering and Technology<br><span style="font-size:.88rem">Oct 2022 – Jul 2024 · CGPA: 9.15/10</span></p><p style="margin-top:16px"><strong>B.Sc. — Mathematics</strong><br>Shrimati Indira Gandhi College<br><span style="font-size:.88rem">2019 – 2022 · 90.5%</span></p></div></aside>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap"><div class="section-head"><div class="kicker">02 / Experience</div><h2>Professional experience</h2><p class="lead">A growing foundation across technical recruitment, HR exposure and business communication.</p></div>
+<div class="timeline">
+<div class="item"><h3>Technical Recruiter</h3><div class="meta">Biz Staffing Comrade Pvt Ltd · Mar 2025 – Present · Bengaluru</div><p>Supporting full-cycle technical recruitment for specialised engineering and technology requirements.</p><ul><li>Source and identify talent for niche technical roles across product, semiconductor, automotive, Gen AI and OEM environments.</li><li>Work on profiles across Linux Kernel, Windows Device Drivers, ADAS, GPU, Embedded Systems, Mobile Development, System Architecture, Motor Design, Vehicle Integration and HVDC.</li><li>Coordinate candidate screening, shortlist sharing, stakeholder communication, interview processes and offer closure.</li><li>Use Boolean search and maintain recruitment updates and coordination records.</li></ul></div>
+<div class="item"><h3>Project Intern</h3><div class="meta">Malladi Drugs and Pharmaceuticals Limited · May 2024 – Jun 2024</div><p>Contributed to a project focused on employee wellness and wellbeing, building exposure to people-related research and workplace topics.</p></div>
+<div class="item"><h3>Marketing and Business Development Intern</h3><div class="meta">Maiyyam · Feb 2024 – Mar 2024</div><p>Gained exposure to sales operations and business communication.</p></div>
+<div class="item"><h3>Human Resources Intern</h3><div class="meta">Kothari Sugars and Chemicals Limited · Aug 2023 – Sep 2023</div><p>Developed foundational exposure to HR management and training and development.</p></div>
+</div></div></section>
+
+<section id="work"><div class="wrap"><div class="section-head"><div class="kicker">03 / Projects &amp; contributions</div><h2>Work shaped by curiosity and collaboration.</h2><p class="lead">Selected projects and initiatives drawn from my academic research and workplace learning experiences.</p></div>
+<div class="project-grid">
+<div class="project">
+<div class="num">RESEARCH PROJECT · 2024</div><h3>A Study on Mental Health and Wellbeing at Work</h3>
+<p><strong>Objective</strong><br>Explore how workplace culture, leadership, stress, work-life balance and organisational support relate to employee mental health and wellbeing.</p>
+<p style="margin-top:13px"><strong>Focus of the work</strong><br>Reviewed the importance of supportive workplace practices and considered interventions such as employee assistance, manager awareness, flexible work and open communication.</p>
+<p style="margin-top:13px"><strong>Key takeaway</strong><br>The project strengthened my understanding of the connection between employee wellbeing and a healthier, more sustainable work environment.</p>
+<div class="tagrow"><span class="tag">Employee wellbeing</span><span class="tag">Workplace culture</span><span class="tag">Research</span></div>
+</div>
+<div class="project">
+<div class="num">LEARNING &amp; DEVELOPMENT INITIATIVE</div><h3>Closing the Communication Gap</h3>
+<p><strong>Objective</strong><br>Make everyday communication gaps visible and encourage employees to reflect on how information is shared, received and understood.</p>
+<p style="margin-top:13px"><strong>My contribution</strong><br>Helped facilitate an information relay activity, followed by surveys and open conversations that surfaced challenges such as unclear instructions, delayed information and hesitation to speak up.</p>
+<p style="margin-top:13px"><strong>Learning and next steps</strong><br>The discussions encouraged ownership and practical commitments, including instruction-clarity practices and the CCC Challenge.</p>
+<div class="tagrow"><span class="tag">Communication</span><span class="tag">Facilitation</span><span class="tag">Employee voice</span></div>
+</div>
+<div class="project">
+<div class="num">ORIGINAL WORKPLACE CONCEPT</div><h3>The 4 PM Theory</h3>
+<p><strong>Central question</strong><br>Why can two people experience the same remaining two hours of a workday so differently?</p>
+<p style="margin-top:13px"><strong>Concept</strong><br>A framework developed from workplace observations to explore how our perception of time influences energy, attention and productivity as the day progresses.</p>
+<p style="margin-top:13px"><strong>What it demonstrates</strong><br>My interest in turning everyday workplace observations into concepts that invite reflection and discussion.</p>
+<div class="tagrow"><span class="tag">Productivity</span><span class="tag">Workplace psychology</span><span class="tag">Concept development</span></div>
+</div>
+<div class="project">
+<div class="num">PROFESSIONAL LEARNING · 2026</div><h3>Design Thinking Masterclass</h3>
+<p><strong>Objective</strong><br>Explore a structured, human-centred approach to understanding challenges before attempting to solve them.</p>
+<p style="margin-top:13px"><strong>Key themes</strong><br>Problem framing, stakeholder perspectives, selectivity bias, curiosity and learning through questions.</p>
+<p style="margin-top:13px"><strong>Personal takeaway</strong><br>Defining the problem clearly can be as important as finding the solution. This experience reinforced my interest in thoughtful problem-solving.</p>
+<div class="tagrow"><span class="tag">Design thinking</span><span class="tag">Problem framing</span><span class="tag">Learning</span></div>
+</div>
+</div>
+<div class="highlight" style="margin-top:22px"><strong>Portfolio note</strong><br>Project descriptions are based on my experience, contributions, and reflections shared on my professional profile. Additional details and measurable outcomes can be provided where applicable.</div></div></section>
+
+<section class="band" id="writing"><div class="wrap"><div class="section-head"><div class="kicker">04 / Writing & publications</div><h2>Ideas worth exploring.</h2><p class="lead">I write about workplace psychology, productivity, mindset and human behaviour — connecting everyday observations with broader questions.</p></div>
+<div class="grid">
+<div class="card article"><small>Workplace psychology</small><h3>“The 4 PM Theory” — Why Two People Experience the Same Two Hours Differently</h3><p>A reflection on how perception influences the way we experience time at work.</p></div>
+<div class="card article"><small>Mindset & behaviour</small><h3>What The Secret Made Me Rethink About Certainty, Fear, and Mindset</h3><p>Exploring overthinking, uncertainty and the difference between predicting life and participating in it.</p></div>
+<div class="card article"><small>Career growth</small><h3>Why the Best Employees Aren't Always the Ones Who Rise?</h3><p>A conversation about sincerity, strategic thinking, humility, kindness and professional growth.</p></div>
+<div class="card article"><small>Self-discovery</small><h3>The Better Half Is You</h3><p>A developing reflection on self-discovery and the relationship we build with ourselves.</p></div>
+</div>
+<div class="card" style="margin-top:18px"><h3>Research publication</h3><p><strong>A Study on Mental Health and Wellbeing at Work</strong> · IJMRSET · June 30, 2024</p><p style="margin-top:8px">The publication discusses workplace mental health, stress management, work-life balance, supportive culture and organisational interventions.</p></div>
+<div class="card" style="margin-top:18px"><h3>Creative publication</h3><p><strong>Let It Be Me</strong> · Spectrum Of Thoughts · October 30, 2021</p><p style="margin-top:8px">A bilingual anthology of short stories and poems featuring 50 co-authors.</p></div>
+<p style="margin-top:20px"><a href="https://www.linkedin.com/in/darinisree/" target="_blank" rel="noopener">Find my articles and professional updates on LinkedIn ↗</a></p>
+</div></section>
+
+<section id="learning"><div class="wrap"><div class="section-head"><div class="kicker">05 / Learning & capabilities</div><h2>Learning is part of the work.</h2><p class="lead">A selection of learning credentials and the capabilities I continue to develop.</p></div>
+<div class="grid">
+<div class="card"><h3>Human Resources with Specialisation in Talent Acquisition</h3><p>Reliance Foundation Skilling Academy in collaboration with NSDC · 120 hours</p></div>
+<div class="card"><h3>Design Thinking Masterclass</h3><p>Attended April 10, 2026 — focused on problem framing, stakeholder perspectives and asking better questions.</p></div>
+<div class="card"><h3>Global Immersion Project</h3><p>KnowSkills TVET College · Kuala Lumpur, 2024</p></div>
+<div class="card"><h3>Additional learning</h3><p>Executive presence, interpersonal communication, purposeful curiosity and understanding anxiety.</p></div>
+</div>
+<h3 style="color:var(--navy);margin:34px 0 15px">Areas of capability</h3>
+<div class="skills"><span class="skill">Technical talent sourcing</span><span class="skill">Boolean search</span><span class="skill">Candidate screening</span><span class="skill">Recruitment coordination</span><span class="skill">Stakeholder communication</span><span class="skill">HR management</span><span class="skill">Employee wellbeing research</span><span class="skill">L&amp;D activities</span><span class="skill">Business communication</span><span class="skill">Workplace writing</span><span class="skill">Research</span><span class="skill">SPSS</span><span class="skill">Microsoft Excel</span><span class="skill">Workday</span></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="kicker">06 / Contact</div><h2>Let's connect around people, ideas and possibilities.</h2><p class="lead">Open to meaningful professional conversations, collaborations and opportunities across talent, HR and people-focused work — as well as writing and workplace learning.</p>
+<div class="contact-card"><p><strong>Darini Sree</strong></p><p>Based in Bengaluru, India</p><p><strong>Phone:</strong> <a href="tel:+918778386263">+91 87783 86263</a></p><p><strong>Email:</strong> <a href="mailto:Sree.thiruwrites@gmail.com">Sree.thiruwrites@gmail.com</a></p><p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/darinisree/" target="_blank" rel="noopener">linkedin.com/in/darinisree ↗</a></p></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Darini Sree. Professional portfolio.</span><span>People · Talent · Workplace · Ideas</span></div></footer>
+</body></html>
